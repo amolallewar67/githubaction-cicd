@@ -14,3 +14,4 @@ resource "aws_subnet" "test" {
   tags = {
     Name = "dev-subnet"
   }
+}
